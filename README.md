@@ -12,8 +12,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0008-string-to-integer-atoi) |
+| [0013-roman-to-integer](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0013-roman-to-integer) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
+## Hash Table
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0013-roman-to-integer) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
