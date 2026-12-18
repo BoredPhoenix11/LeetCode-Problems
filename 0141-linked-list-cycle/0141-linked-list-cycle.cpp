@@ -12,6 +12,10 @@ public:
         ListNode* slow = head;
         ListNode* fast = head;
 
+        if (head == nullptr) {
+            return false;
+        }
+
         while (fast != nullptr && fast->next != nullptr) {
             slow = slow -> next;
             fast = fast -> next -> next;
