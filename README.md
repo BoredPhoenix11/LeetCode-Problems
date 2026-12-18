@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0031-next-permutation) |
+| [0039-combination-sum](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0039-combination-sum) |
 | [0088-merge-sorted-array](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -97,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0543-diameter-of-binary-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
