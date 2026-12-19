@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Hash Table
 |  |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0039-combination-sum) |
+| [0053-maximum-subarray](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0238-product-of-array-except-self](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0238-product-of-array-except-self) |
@@ -116,4 +118,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0238-product-of-array-except-self) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
