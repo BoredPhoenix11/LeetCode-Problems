@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0013-roman-to-integer) |
+| [0036-valid-sudoku](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0141-linked-list-cycle) |
 | [0347-top-k-frequent-elements](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0031-next-permutation) |
+| [0036-valid-sudoku](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0039-combination-sum) |
 | [0049-group-anagrams](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0053-maximum-subarray) |
@@ -146,4 +148,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
