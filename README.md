@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0125-valid-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0567-permutation-in-string) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0141-linked-list-cycle) |
 | [0347-top-k-frequent-elements](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0424-longest-repeating-character-replacement) |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
