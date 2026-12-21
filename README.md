@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0039-combination-sum) |
 | [0049-group-anagrams](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0053-maximum-subarray) |
+| [0074-search-a-2d-matrix](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Monotonic Stack
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0036-valid-sudoku) |
+| [0074-search-a-2d-matrix](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0074-search-a-2d-matrix) |
 ## Sliding Window
 |  |
 | ------- |
