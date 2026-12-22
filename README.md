@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0076-minimum-window-substring) |
 | [0138-copy-list-with-random-pointer](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0146-lru-cache/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0567-permutation-in-string) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0143-reorder-list/) | Medium |
+| [0146-lru-cache](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0146-lru-cache/) | Medium |
 | [0206-reverse-linked-list](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0206-reverse-linked-list) |
 ## Stack
 | Problem Name | Difficulty |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0146-lru-cache/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -207,4 +210,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0287-find-the-duplicate-number/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->
