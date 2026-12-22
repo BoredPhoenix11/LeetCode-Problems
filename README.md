@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0143-reorder-list/) | Medium |
+| [0155-min-stack](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0155-min-stack/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Recursion
 | Problem Name | Difficulty |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0146-lru-cache/) | Medium |
+| [0155-min-stack](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0155-min-stack/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
