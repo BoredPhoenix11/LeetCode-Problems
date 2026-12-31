@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -165,11 +166,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0572-subtree-of-another-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -178,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0543-diameter-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -262,4 +266,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0572-subtree-of-another-tree](https://github.com/BoredPhoenix11/LeetCode-Problems/tree/main/0572-subtree-of-another-tree/) | Easy |
 <!---LeetCode Topics End-->
